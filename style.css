@@ -1,0 +1,176 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif; 
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;            
+    padding: 15px 40px;         
+    border-bottom: 2px solid #3b82f6; 
+    background-color: #ffffff;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 40px; 
+}
+
+.left img {
+    height: 30px;
+    display: block;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 25px; 
+}
+
+.menu a {
+    text-decoration: none; 
+    color: #1a1a1a;       
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.menu a:hover {
+    color: #3b82f6; 
+}
+
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+.header-icon {
+    width: 24px; 
+    height: 24px;
+    border-radius: 50%; 
+    object-fit: cover;  
+    background-color: #e0e0e0; 
+}
+
+
+.header-icon:last-child {
+    width: 42px;
+    height: 42px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.banner {
+    margin-bottom: 50px;
+}
+
+.banner h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+.banner-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+
+.btn {
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-blue {
+    background-color: #0084ff;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-blue:hover {
+    background-color: #006dd3;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #0084ff;
+    border: 2px solid #0084ff;
+}
+
+.btn-outline:hover {
+    background-color: rgba(0, 132, 255, 0.05);
+}
+
+
+.courses-section {
+    margin-bottom: 40px;
+}
+
+.courses-section h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+}
+
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px; 
+}
+
+
+.course-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card-placeholder {
+    width: 100%;
+    height: 180px; 
+    background-color: #cccccc;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.course-card:hover .card-placeholder {
+    background-color: #b3b3b3; 
+}
+
+
+@media (max-width: 900px) {
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+    .banner h1 {
+        font-size: 28px;
+    }
+}
